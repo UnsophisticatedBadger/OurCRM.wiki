@@ -13,3 +13,6 @@ Every OurCRM database file is encrypted at rest. Even if someone gets hold of yo
 
 ## Log In and Out
 On every launch after the first, OurCRM asks for your master password before showing any data. Enter it correctly and the app opens to your dashboard; get it wrong and OurCRM tells you, with a wait time that doubles after each consecutive failed attempt (2s, then 4s, then 8s, ...) before you can try again. You can log out at any time — via File > Logout or the toolbar logout button — without closing the app. Logging out returns you to the login screen, re-encrypts and closes the database, and makes your data inaccessible until you log back in with the correct password.
+
+## Auto-Lock After Inactivity
+If you step away from your desk, OurCRM locks itself automatically after 30 seconds without any keyboard or mouse activity — you don't have to remember to lock it yourself. Any input resets the countdown while you're actively working, so normal use never triggers it. The lock screen covers your data completely until you enter your master password again; an incorrect password shows an error without dismissing the lock. Unlocking returns you to exactly where you were. (The 30-second timeout is fixed for now — a configurable timeout, including an option to turn auto-lock off, is planned separately.)
