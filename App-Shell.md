@@ -11,6 +11,6 @@ OurCRM's main areas are listed in a sidebar on the left. Click any item to jump 
 | Properties | Ctrl+4 |
 | Transactions | Ctrl+5 |
 | Calendar | Ctrl+6 |
-| Settings | Ctrl+7 or Ctrl+, |
+| Settings | Ctrl+7 or Ctrl+, (comma) |
 
 A printable, all-in-one version of every OurCRM shortcut also lives on the [Keyboard Shortcuts](Keyboard-Shortcuts) page.

@@ -13,4 +13,4 @@ Every keyboard shortcut in OurCRM, in one place — print this page and keep it 
 | Ctrl+5 | Go to Transactions |
 | Ctrl+6 | Go to Calendar |
 | Ctrl+7 | Go to Settings |
-| Ctrl+, | Go to Settings |
+| Ctrl+, (comma) | Go to Settings |
