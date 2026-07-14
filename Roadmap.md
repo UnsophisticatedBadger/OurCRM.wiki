@@ -30,7 +30,7 @@ Authentication & Security (master password, recovery password, encrypted databas
 | #9 | Password Recovery Flow | ✅ Done |
 | #10 | Navigate Between Sections | ✅ Done |
 | #11 | Open the Settings Window | ✅ Done |
-| #12 | Configure General Settings | 📋 Planned |
+| #12 | Configure General Settings | ✅ Done |
 | #13 | Configure Security Settings | ✅ Done |
 | #14 | Home Dashboard | 📋 Planned |
 | #15 | Dashboard Quick Actions Navigation | 📋 Planned |
