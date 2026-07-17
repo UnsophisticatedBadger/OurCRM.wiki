@@ -65,10 +65,6 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 
 | # | Story | Status |
 |---|-------|--------|
-| #16 | Search Contacts Globally | 📋 Planned |
-| #17 | Search Across All Sections | 📋 Planned |
-| #18 | Quick Actions In Global Search | 📋 Planned |
-| #19 | Recent Searches And Quick Access | 📋 Planned |
 | #43 | Manually Add Contact To Call List | 📋 Planned |
 | #44 | View Call List | 📋 Planned |
 | #45 | Log Call Outcome | 📋 Planned |
@@ -86,54 +82,56 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #58 | View Contact Details | 📋 Planned |
 | #59 | Edit A Contact | 📋 Planned |
 | #60 | Delete A Contact | 📋 Planned |
-| #61 | Add Notes To A Contact | 📋 Planned |
-| #62 | Tag Contacts | 📋 Planned |
-| #63 | Filter Contacts By Tags | 📋 Planned |
 | #64 | Search Contacts | 📋 Planned |
-| #65 | Search Contacts Across All Fields | 📋 Planned |
-| #66 | Upload Document To Contact | 📋 Planned |
-| #67 | View Contact Documents | 📋 Planned |
-| #68 | Download Document | 📋 Planned |
-| #69 | Delete Document | 📋 Planned |
 | #70 | Create A New Lead | 📋 Planned |
 | #71 | View Lead List | 📋 Planned |
 | #72 | Edit A Lead | 📋 Planned |
 | #73 | Move Lead Through Pipeline | 📋 Planned |
 | #74 | View Sales Pipeline | 📋 Planned |
 | #75 | Mark Lead As Converted | 📋 Planned |
-| #76 | View Converted Leads | 📋 Planned |
-| #77 | Track Conversion Rate | 📋 Planned |
 | #78 | Fetch HAR MLS Listings | 📋 Planned |
-| #79 | Import HAR Listing As Property | 📋 Planned |
-| #80 | View Error Logs | 📋 Planned |
-| #81 | Report Bug With Error Logs | 📋 Planned |
-| #82 | Configure Log Level | 📋 Planned |
-| #83 | Clear Old Logs | 📋 Planned |
-| #84 | Export Logs For Support | 📋 Planned |
-| #85 | Log File Management | 📋 Planned |
-| #86 | Log Statistics | 📋 Planned |
-| #87 | Check For And Install Application Updates | 📋 Planned |
-| #89 | Contact Categories | 📋 Planned |
-| #90 | Edit And Delete Contact Notes | 📋 Planned |
-| #91 | Lead Activity History | 📋 Planned |
-| #92 | Database Indexing For Performance | 📋 Planned |
-| #93 | Auto-Install Updates | 📋 Planned |
-| #94 | Roll Back A Failed Update | 📋 Planned |
-| #95 | Lead Conversion Report | 📋 Planned |
-| #96 | Update Lead Status From Showing Outcome | 📋 Planned |
-| #97 | Save Search Criteria For Leads And Properties | 📋 Planned |
-| #98 | Bulk Import MLS Listings As Properties | 📋 Planned |
-| #99 | Re-Sync Property From MLS | 📋 Planned |
-| #100 | MLS Listing Photo Lightbox | 📋 Planned |
-| #101 | Map View For MLS Listing | 📋 Planned |
 
 ---
 
 ## Extended CRM
-Properties, Transactions, Calendar & Showings, and Tasks — rounding the app out into a full pipeline from lead to closing.
+Properties, Transactions, Calendar & Showings, and Tasks — rounding the app out into a full pipeline from lead to closing. Also everything else that makes this a complete, trustworthy CRM beyond the initial call-list loop: full/cross-section search, contact tags/documents/notes, data safety (backup/restore, CSV import), lead/conversion reporting, and showing/lead notifications.
 
 | # | Story | Status |
 |---|-------|--------|
+| #16 | Search Contacts Globally | 📋 Planned |
+| #17 | Search Across All Sections | 📋 Planned |
+| #18 | Quick Actions In Global Search | 📋 Planned |
+| #19 | Recent Searches And Quick Access | 📋 Planned |
+| #62 | Tag Contacts | 📋 Planned |
+| #63 | Filter Contacts By Tags | 📋 Planned |
+| #65 | Search Contacts Across All Fields | 📋 Planned |
+| #66 | Upload Document To Contact | 📋 Planned |
+| #67 | View Contact Documents | 📋 Planned |
+| #68 | Download Document | 📋 Planned |
+| #69 | Delete Document | 📋 Planned |
+| #76 | View Converted Leads | 📋 Planned |
+| #77 | Track Conversion Rate | 📋 Planned |
+| #79 | Import HAR Listing As Property | 📋 Planned |
+| #80 | View Error Logs | 📋 Planned |
+| #81 | Report Bug With Error Logs | 📋 Planned |
+| #84 | Export Logs For Support | 📋 Planned |
+| #87 | Check For And Install Application Updates | 📋 Planned |
+| #90 | Edit And Delete Contact Notes | 📋 Planned |
+| #91 | Lead Activity History | 📋 Planned |
+| #92 | Database Indexing For Performance | 📋 Planned |
+| #95 | Lead Conversion Report | 📋 Planned |
+| #96 | Update Lead Status From Showing Outcome | 📋 Planned |
+| #98 | Bulk Import MLS Listings As Properties | 📋 Planned |
+| #99 | Re-Sync Property From MLS | 📋 Planned |
+| #153 | Desktop Notifications For New Leads | 📋 Planned |
+| #154 | In-App Notifications | 📋 Planned |
+| #156 | Notification For Showing Reminders | 📋 Planned |
+| #158 | Create Manual Backup | 📋 Planned |
+| #159 | Restore From Backup | 📋 Planned |
+| #160 | Scheduled Automatic Backups | 📋 Planned |
+| #163 | Import Contacts From CSV | 📋 Planned |
+| #164 | Import Leads From CSV | 📋 Planned |
+| #166 | Export Contacts To CSV | 📋 Planned |
 | #104 | Create A New Property Listing | 📋 Planned |
 | #105 | View Property List | 📋 Planned |
 | #106 | View Property Details | 📋 Planned |
@@ -183,28 +181,30 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #150 | Drag-and-Drop Event Rescheduling | 📋 Planned |
 | #151 | Create Follow-Up Task After Completing A Showing | 📋 Planned |
 | #152 | Bulk Task Operations | 📋 Planned |
+| #61 | Add Notes To A Contact | 📋 Planned |
 
 ---
 
 ## Production
-Notifications, Backup & Recovery, Import & Export, Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search), plus auto-generated PDF documentation — hardening the app for reliable daily production use. Ongoing bug fixing across all shipped capabilities is part of this milestone as issues surface.
+Refinements beyond the essentials: advanced notification preferences, import/export polish (VCard, Excel, field mappings, backup history), application logging and update management, Contact Categories, MLS listing polish (photo lightbox, map view), Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search), plus auto-generated PDF documentation — hardening the app for reliable daily production use. Ongoing bug fixing across all shipped capabilities is part of this milestone as issues surface.
 
 | # | Story | Status |
 |---|-------|--------|
-| #153 | Desktop Notifications For New Leads | 📋 Planned |
-| #154 | In-App Notifications | 📋 Planned |
+| #82 | Configure Log Level | 📋 Planned |
+| #83 | Clear Old Logs | 📋 Planned |
+| #85 | Log File Management | 📋 Planned |
+| #86 | Log Statistics | 📋 Planned |
+| #89 | Contact Categories | 📋 Planned |
+| #93 | Auto-Install Updates | 📋 Planned |
+| #94 | Roll Back A Failed Update | 📋 Planned |
+| #97 | Save Search Criteria For Leads And Properties | 📋 Planned |
+| #100 | MLS Listing Photo Lightbox | 📋 Planned |
+| #101 | Map View For MLS Listing | 📋 Planned |
 | #155 | Notification Preferences | 📋 Planned |
-| #156 | Notification For Showing Reminders | 📋 Planned |
 | #157 | Notification For Email Received | 📋 Planned |
-| #158 | Create Manual Backup | 📋 Planned |
-| #159 | Restore From Backup | 📋 Planned |
-| #160 | Scheduled Automatic Backups | 📋 Planned |
 | #161 | Handle Duplicate Contacts During Import | 📋 Planned |
 | #162 | Import Contacts From VCard | 📋 Planned |
-| #163 | Import Contacts From CSV | 📋 Planned |
-| #164 | Import Leads From CSV | 📋 Planned |
 | #165 | Export Contacts To VCard | 📋 Planned |
-| #166 | Export Contacts To CSV | 📋 Planned |
 | #167 | PDF Manual Auto-generation | 📋 Planned |
 | #168 | Advanced Notification Preferences | 📋 Planned |
 | #169 | View Backup History | 📋 Planned |
