@@ -74,7 +74,6 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #45 | Log Call Outcome | 📋 Planned |
 | #46 | Set Callback Timeframe | 📋 Planned |
 | #47 | View Due Callbacks | 📋 Planned |
-| #48 | Dashboard | 📋 Planned |
 | #49 | Configure HAR MLS Credentials | 📋 Planned |
 | #50 | Windows Installer | 📋 Planned |
 | #51 | Search HAR MLS Listings | 📋 Planned |
