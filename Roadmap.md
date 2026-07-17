@@ -16,8 +16,8 @@ Developer infrastructure: the CI pipeline and automated release/versioning workf
 
 ---
 
-## Secure Shell — In Progress
-Authentication & Security (master password, recovery password, encrypted database, login/logout, auto-lock, password recovery and change) and the App Shell (navigation, dashboard, settings, global search). This is the first milestone with a running, securable application — see the [Authentication & Security](Authentication-and-Security) wiki page.
+## Secure Shell — Complete
+Authentication & Security (master password, recovery password, encrypted database, login/logout, auto-lock, password recovery and change) and the App Shell baseline (navigation, dashboard, settings). This is the first milestone with a running, securable application — see the [Authentication & Security](Authentication-and-Security) wiki page.
 
 | # | Story | Status |
 |---|-------|--------|
@@ -34,34 +34,11 @@ Authentication & Security (master password, recovery password, encrypted databas
 | #13 | Configure Security Settings | ✅ Done |
 | #14 | Home Dashboard | ✅ Done |
 | #15 | Dashboard Quick Actions Navigation | ✅ Done |
-| #20 | Dashboard Stats Widget | 📋 Planned |
-| #21 | Dashboard Today's Schedule Widget | 📋 Planned |
-| #22 | Dashboard Recent Activity Widget | 📋 Planned |
-| #23 | Security Event Logging | 📋 Planned |
-| #24 | In-App Help | 📋 Planned |
-| #25 | Save Search Criteria | 📋 Planned |
-| #26 | Warn Before Discarding Unsaved Changes | 📋 Planned |
-| #27 | Fuzzy Search | 📋 Planned |
-| #28 | Search Operators | 📋 Planned |
-| #29 | Advanced Search Filters | 📋 Planned |
-| #30 | Custom Accent Color | 📋 Planned |
-| #31 | Font Size Adjustment | 📋 Planned |
-| #32 | Additional Language Support | 📋 Planned |
-| #33 | Currency Format By Locale | 📋 Planned |
-| #34 | Plugin Installation And Management | 📋 Planned |
-| #35 | Resizable And Adaptive Window Layout | 📋 Planned |
-| #36 | Pagination For Large Lists | 📋 Planned |
-| #37 | Record Prices In Multiple Currencies | 📋 Planned |
-| #38 | Create A Standalone Note | 📋 Planned |
-| #39 | View Notes List | 📋 Planned |
-| #40 | Search Notes | 📋 Planned |
-| #41 | Rich Text And Tags In Notes | 📋 Planned |
-| #42 | View Notes Linked To A Record | 📋 Planned |
 
 ---
 
 ## MVP
-Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-call), and the infrastructure needed to run reliably day to day (logging, update checks, database indexing, installers). This is the first milestone an agent could use for real work.
+Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-call), the infrastructure needed to run reliably day to day (logging, update checks, database indexing, installers), and the core dashboard/shell essentials (stats, today's schedule, recent activity, security event logging, in-app help, font size, adaptive window layout, pagination). This is the first milestone an agent could use for real work.
 
 | # | Story | Status |
 |---|-------|--------|
@@ -90,11 +67,19 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #75 | Mark Lead As Converted | 📋 Planned |
 | #50 | Windows Installer | 📋 Planned |
 | #55 | MacOS Build On Tag | 📋 Planned |
+| #20 | Dashboard Stats Widget | 📋 Planned |
+| #21 | Dashboard Today's Schedule Widget | 📋 Planned |
+| #22 | Dashboard Recent Activity Widget | 📋 Planned |
+| #23 | Security Event Logging | 📋 Planned |
+| #24 | In-App Help | 📋 Planned |
+| #31 | Font Size Adjustment | 📋 Planned |
+| #35 | Resizable And Adaptive Window Layout | 📋 Planned |
+| #36 | Pagination For Large Lists | 📋 Planned |
 
 ---
 
 ## Extended CRM
-Properties, Transactions, Calendar & Showings, and Tasks — rounding the app out into a full pipeline from lead to closing. Also everything else that makes this a complete, trustworthy CRM beyond the initial call-list loop: full/cross-section search, contact tags/documents/notes, data safety (backup/restore, CSV import), lead/conversion reporting, and showing/lead notifications.
+Properties, Transactions, Calendar & Showings, and Tasks — rounding the app out into a full pipeline from lead to closing. Also everything else that makes this a complete, trustworthy CRM beyond the initial call-list loop: full/cross-section search, contact tags/documents/notes, data safety (backup/restore, CSV import), lead/conversion reporting, showing/lead notifications, and warning before discarding unsaved changes.
 
 | # | Story | Status |
 |---|-------|--------|
@@ -182,11 +167,12 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #148 | Manage Multiple ICal Export Profiles | 📋 Planned |
 | #150 | Drag-and-Drop Event Rescheduling | 📋 Planned |
 | #152 | Bulk Task Operations | 📋 Planned |
+| #26 | Warn Before Discarding Unsaved Changes | 📋 Planned |
 
 ---
 
 ## Production
-Refinements beyond the essentials: advanced notification preferences, import/export polish (VCard, Excel, field mappings, backup history), application logging and update management, Contact Categories, MLS listing polish (photo lightbox, map view), Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search), plus auto-generated PDF documentation — hardening the app for reliable daily production use. Ongoing bug fixing across all shipped capabilities is part of this milestone as issues surface.
+Refinements beyond the essentials: advanced notification preferences, import/export polish (VCard, Excel, field mappings, backup history), application logging and update management, Contact Categories, MLS listing polish (photo lightbox, map view), cosmetic/accessibility/platform extras (accent color, language, currency, plugins, fuzzy/advanced search), the standalone Notes feature, Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search), plus auto-generated PDF documentation — hardening the app for reliable daily production use. Ongoing bug fixing across all shipped capabilities is part of this milestone as issues surface.
 
 | # | Story | Status |
 |---|-------|--------|
@@ -213,6 +199,20 @@ Refinements beyond the essentials: advanced notification preferences, import/exp
 | #100 | MLS Listing Photo Lightbox | 📋 Planned |
 | #101 | Map View For MLS Listing | 📋 Planned |
 | #103 | Linux Build On Tag | 📋 Planned |
+| #25 | Save Search Criteria | 📋 Planned |
+| #27 | Fuzzy Search | 📋 Planned |
+| #28 | Search Operators | 📋 Planned |
+| #29 | Advanced Search Filters | 📋 Planned |
+| #30 | Custom Accent Color | 📋 Planned |
+| #32 | Additional Language Support | 📋 Planned |
+| #33 | Currency Format By Locale | 📋 Planned |
+| #34 | Plugin Installation And Management | 📋 Planned |
+| #37 | Record Prices In Multiple Currencies | 📋 Planned |
+| #38 | Create A Standalone Note | 📋 Planned |
+| #39 | View Notes List | 📋 Planned |
+| #40 | Search Notes | 📋 Planned |
+| #41 | Rich Text And Tags In Notes | 📋 Planned |
+| #42 | View Notes Linked To A Record | 📋 Planned |
 | #102 | Twilio Calling Integration | 📋 Planned |
 | #157 | Notification For Email Received | 📋 Planned |
 | #175 | Configure Email Settings | 📋 Planned |
