@@ -25,3 +25,6 @@ Default Landing Page and Startup Behavior control what you see when OurCRM opens
 
 ## Configure Security Settings
 The Security category controls auto-lock: set how many minutes OurCRM can sit idle before it locks itself, or choose "Never" (0 minutes) to turn auto-lock off entirely. Any activity — typing, clicking, moving the mouse — resets the countdown. Changes take effect the moment you click Save, in the same session, with no need to restart the app, and are remembered the next time you open OurCRM. If a setting can't be saved (for example, a disk error), you'll see an error message and your unsaved change stays in the form so you can try again.
+
+## Home Dashboard
+The Dashboard is where OurCRM opens by default after you log in (unless you've changed your Default Landing Page in General settings), giving you an overview before you dive into a specific section. It has three areas: a Stats region showing at-a-glance counts for Contacts, Active Leads, Properties, and items Due Today; a Today's Schedule area for today's calendar events and showings; and Quick Actions — one-click New Contact, New Lead, New Property, and New Task buttons that jump straight to the right section. Today's Schedule is a placeholder for now and will show your actual day once that feature lands.
