@@ -188,7 +188,7 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 ---
 
 ## Production
-Notifications, Backup & Recovery, and Import & Export, plus auto-generated PDF documentation — hardening the app for reliable daily production use.
+Notifications, Backup & Recovery, Import & Export, Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search), plus auto-generated PDF documentation — hardening the app for reliable daily production use. Ongoing bug fixing across all shipped capabilities is part of this milestone as issues surface.
 
 | # | Story | Status |
 |---|-------|--------|
@@ -214,14 +214,6 @@ Notifications, Backup & Recovery, and Import & Export, plus auto-generated PDF d
 | #172 | Export To JSON (Full Backup) | 📋 Planned |
 | #173 | Export Selected Or Filtered Contacts | 📋 Planned |
 | #174 | Navigate From Notification To Related Record | 📋 Planned |
-
----
-
-## Post-Production
-Email integration, Telephony extensions, and AI Features (lead qualification, AI drafting, natural-language search) — planned for after the v1.0 production release.
-
-| # | Story | Status |
-|---|-------|--------|
 | #102 | Twilio Calling Integration | 📋 Planned |
 | #103 | Linux Build On Tag | 📋 Planned |
 | #175 | Configure Email Settings | 📋 Planned |
