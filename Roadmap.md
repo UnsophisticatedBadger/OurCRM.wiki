@@ -32,12 +32,8 @@ Authentication & Security (master password, recovery password, encrypted databas
 | #11 | Open the Settings Window | ✅ Done |
 | #12 | Configure General Settings | ✅ Done |
 | #13 | Configure Security Settings | ✅ Done |
-| #14 | Home Dashboard | 📋 Planned |
-| #15 | Dashboard Quick Actions Navigation | 📋 Planned |
-| #16 | Search Contacts Globally | 📋 Planned |
-| #17 | Search Across All Sections | 📋 Planned |
-| #18 | Quick Actions In Global Search | 📋 Planned |
-| #19 | Recent Searches And Quick Access | 📋 Planned |
+| #14 | Home Dashboard | ✅ Done |
+| #15 | Dashboard Quick Actions Navigation | ✅ Done |
 | #20 | Dashboard Stats Widget | 📋 Planned |
 | #21 | Dashboard Today's Schedule Widget | 📋 Planned |
 | #22 | Dashboard Recent Activity Widget | 📋 Planned |
@@ -69,6 +65,10 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 
 | # | Story | Status |
 |---|-------|--------|
+| #16 | Search Contacts Globally | 📋 Planned |
+| #17 | Search Across All Sections | 📋 Planned |
+| #18 | Quick Actions In Global Search | 📋 Planned |
+| #19 | Recent Searches And Quick Access | 📋 Planned |
 | #43 | Manually Add Contact To Call List | 📋 Planned |
 | #44 | View Call List | 📋 Planned |
 | #45 | Log Call Outcome | 📋 Planned |
