@@ -65,31 +65,31 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 
 | # | Story | Status |
 |---|-------|--------|
-| #43 | Manually Add Contact To Call List | 📋 Planned |
-| #44 | View Call List | 📋 Planned |
-| #45 | Log Call Outcome | 📋 Planned |
-| #46 | Set Callback Timeframe | 📋 Planned |
-| #47 | View Due Callbacks | 📋 Planned |
-| #49 | Configure HAR MLS Credentials | 📋 Planned |
-| #50 | Windows Installer | 📋 Planned |
-| #51 | Search HAR MLS Listings | 📋 Planned |
-| #52 | View HAR Listing Details | 📋 Planned |
-| #53 | Add Property Owner To Call List From MLS | 📋 Planned |
-| #54 | Google Voice Click-to-Call | 📋 Planned |
-| #55 | MacOS Build On Tag | 📋 Planned |
 | #56 | Create A New Contact | 📋 Planned |
 | #57 | View Contact List | 📋 Planned |
 | #58 | View Contact Details | 📋 Planned |
 | #59 | Edit A Contact | 📋 Planned |
 | #60 | Delete A Contact | 📋 Planned |
 | #64 | Search Contacts | 📋 Planned |
+| #43 | Manually Add Contact To Call List | 📋 Planned |
+| #44 | View Call List | 📋 Planned |
+| #45 | Log Call Outcome | 📋 Planned |
+| #46 | Set Callback Timeframe | 📋 Planned |
+| #47 | View Due Callbacks | 📋 Planned |
+| #49 | Configure HAR MLS Credentials | 📋 Planned |
+| #51 | Search HAR MLS Listings | 📋 Planned |
+| #52 | View HAR Listing Details | 📋 Planned |
+| #53 | Add Property Owner To Call List From MLS | 📋 Planned |
+| #54 | Google Voice Click-to-Call | 📋 Planned |
+| #78 | Fetch HAR MLS Listings | 📋 Planned |
 | #70 | Create A New Lead | 📋 Planned |
 | #71 | View Lead List | 📋 Planned |
 | #72 | Edit A Lead | 📋 Planned |
 | #73 | Move Lead Through Pipeline | 📋 Planned |
 | #74 | View Sales Pipeline | 📋 Planned |
 | #75 | Mark Lead As Converted | 📋 Planned |
-| #78 | Fetch HAR MLS Listings | 📋 Planned |
+| #50 | Windows Installer | 📋 Planned |
+| #55 | MacOS Build On Tag | 📋 Planned |
 
 ---
 
@@ -98,40 +98,28 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 
 | # | Story | Status |
 |---|-------|--------|
-| #16 | Search Contacts Globally | 📋 Planned |
-| #17 | Search Across All Sections | 📋 Planned |
-| #18 | Quick Actions In Global Search | 📋 Planned |
-| #19 | Recent Searches And Quick Access | 📋 Planned |
-| #62 | Tag Contacts | 📋 Planned |
-| #63 | Filter Contacts By Tags | 📋 Planned |
-| #65 | Search Contacts Across All Fields | 📋 Planned |
-| #66 | Upload Document To Contact | 📋 Planned |
-| #67 | View Contact Documents | 📋 Planned |
-| #68 | Download Document | 📋 Planned |
-| #69 | Delete Document | 📋 Planned |
-| #76 | View Converted Leads | 📋 Planned |
-| #77 | Track Conversion Rate | 📋 Planned |
-| #79 | Import HAR Listing As Property | 📋 Planned |
-| #80 | View Error Logs | 📋 Planned |
-| #81 | Report Bug With Error Logs | 📋 Planned |
-| #84 | Export Logs For Support | 📋 Planned |
-| #87 | Check For And Install Application Updates | 📋 Planned |
-| #90 | Edit And Delete Contact Notes | 📋 Planned |
-| #91 | Lead Activity History | 📋 Planned |
-| #92 | Database Indexing For Performance | 📋 Planned |
-| #95 | Lead Conversion Report | 📋 Planned |
-| #96 | Update Lead Status From Showing Outcome | 📋 Planned |
-| #98 | Bulk Import MLS Listings As Properties | 📋 Planned |
-| #99 | Re-Sync Property From MLS | 📋 Planned |
-| #153 | Desktop Notifications For New Leads | 📋 Planned |
-| #154 | In-App Notifications | 📋 Planned |
-| #156 | Notification For Showing Reminders | 📋 Planned |
 | #158 | Create Manual Backup | 📋 Planned |
 | #159 | Restore From Backup | 📋 Planned |
 | #160 | Scheduled Automatic Backups | 📋 Planned |
 | #163 | Import Contacts From CSV | 📋 Planned |
 | #164 | Import Leads From CSV | 📋 Planned |
 | #166 | Export Contacts To CSV | 📋 Planned |
+| #153 | Desktop Notifications For New Leads | 📋 Planned |
+| #154 | In-App Notifications | 📋 Planned |
+| #61 | Add Notes To A Contact | 📋 Planned |
+| #66 | Upload Document To Contact | 📋 Planned |
+| #67 | View Contact Documents | 📋 Planned |
+| #68 | Download Document | 📋 Planned |
+| #69 | Delete Document | 📋 Planned |
+| #16 | Search Contacts Globally | 📋 Planned |
+| #62 | Tag Contacts | 📋 Planned |
+| #63 | Filter Contacts By Tags | 📋 Planned |
+| #65 | Search Contacts Across All Fields | 📋 Planned |
+| #90 | Edit And Delete Contact Notes | 📋 Planned |
+| #79 | Import HAR Listing As Property | 📋 Planned |
+| #96 | Update Lead Status From Showing Outcome | 📋 Planned |
+| #98 | Bulk Import MLS Listings As Properties | 📋 Planned |
+| #99 | Re-Sync Property From MLS | 📋 Planned |
 | #104 | Create A New Property Listing | 📋 Planned |
 | #105 | View Property List | 📋 Planned |
 | #106 | View Property Details | 📋 Planned |
@@ -147,7 +135,6 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #116 | Add Transaction Notes | 📋 Planned |
 | #117 | Cancel A Transaction | 📋 Planned |
 | #118 | View Closed Transactions | 📋 Planned |
-| #119 | View Closed Transactions Report | 📋 Planned |
 | #120 | View Calendar | 📋 Planned |
 | #121 | Create A Calendar Event | 📋 Planned |
 | #122 | Schedule A Showing | 📋 Planned |
@@ -159,15 +146,31 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #128 | Create A Task | 📋 Planned |
 | #129 | View Task List | 📋 Planned |
 | #130 | Mark Task Complete | 📋 Planned |
-| #131 | Change Task Priority | 📋 Planned |
 | #132 | Set Task Due Date And Reminder | 📋 Planned |
 | #133 | View Overdue Tasks | 📋 Planned |
 | #134 | View Today's Tasks | 📋 Planned |
 | #135 | Edit A Task | 📋 Planned |
 | #136 | Delete A Task | 📋 Planned |
+| #139 | Commission Report | 📋 Planned |
+| #149 | Detect Overlapping Showings | 📋 Planned |
+| #151 | Create Follow-Up Task After Completing A Showing | 📋 Planned |
+| #156 | Notification For Showing Reminders | 📋 Planned |
+| #17 | Search Across All Sections | 📋 Planned |
+| #18 | Quick Actions In Global Search | 📋 Planned |
+| #19 | Recent Searches And Quick Access | 📋 Planned |
+| #91 | Lead Activity History | 📋 Planned |
+| #76 | View Converted Leads | 📋 Planned |
+| #77 | Track Conversion Rate | 📋 Planned |
+| #80 | View Error Logs | 📋 Planned |
+| #81 | Report Bug With Error Logs | 📋 Planned |
+| #84 | Export Logs For Support | 📋 Planned |
+| #87 | Check For And Install Application Updates | 📋 Planned |
+| #92 | Database Indexing For Performance | 📋 Planned |
+| #95 | Lead Conversion Report | 📋 Planned |
+| #119 | View Closed Transactions Report | 📋 Planned |
+| #131 | Change Task Priority | 📋 Planned |
 | #137 | Edit And Delete Transaction Notes | 📋 Planned |
 | #138 | Past Showings View | 📋 Planned |
-| #139 | Commission Report | 📋 Planned |
 | #140 | Sync With Google Calendar | 📋 Planned |
 | #141 | Sync With Outlook Calendar | 📋 Planned |
 | #142 | Export Calendar As ICal File | 📋 Planned |
@@ -177,11 +180,8 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #146 | Sync Multiple Calendar Accounts | 📋 Planned |
 | #147 | Filter ICal Export By Event Type | 📋 Planned |
 | #148 | Manage Multiple ICal Export Profiles | 📋 Planned |
-| #149 | Detect Overlapping Showings | 📋 Planned |
 | #150 | Drag-and-Drop Event Rescheduling | 📋 Planned |
-| #151 | Create Follow-Up Task After Completing A Showing | 📋 Planned |
 | #152 | Bulk Task Operations | 📋 Planned |
-| #61 | Add Notes To A Contact | 📋 Planned |
 
 ---
 
@@ -190,18 +190,7 @@ Refinements beyond the essentials: advanced notification preferences, import/exp
 
 | # | Story | Status |
 |---|-------|--------|
-| #82 | Configure Log Level | 📋 Planned |
-| #83 | Clear Old Logs | 📋 Planned |
-| #85 | Log File Management | 📋 Planned |
-| #86 | Log Statistics | 📋 Planned |
-| #89 | Contact Categories | 📋 Planned |
-| #93 | Auto-Install Updates | 📋 Planned |
-| #94 | Roll Back A Failed Update | 📋 Planned |
-| #97 | Save Search Criteria For Leads And Properties | 📋 Planned |
-| #100 | MLS Listing Photo Lightbox | 📋 Planned |
-| #101 | Map View For MLS Listing | 📋 Planned |
 | #155 | Notification Preferences | 📋 Planned |
-| #157 | Notification For Email Received | 📋 Planned |
 | #161 | Handle Duplicate Contacts During Import | 📋 Planned |
 | #162 | Import Contacts From VCard | 📋 Planned |
 | #165 | Export Contacts To VCard | 📋 Planned |
@@ -213,8 +202,19 @@ Refinements beyond the essentials: advanced notification preferences, import/exp
 | #172 | Export To JSON (Full Backup) | 📋 Planned |
 | #173 | Export Selected Or Filtered Contacts | 📋 Planned |
 | #174 | Navigate From Notification To Related Record | 📋 Planned |
-| #102 | Twilio Calling Integration | 📋 Planned |
+| #82 | Configure Log Level | 📋 Planned |
+| #83 | Clear Old Logs | 📋 Planned |
+| #85 | Log File Management | 📋 Planned |
+| #86 | Log Statistics | 📋 Planned |
+| #93 | Auto-Install Updates | 📋 Planned |
+| #94 | Roll Back A Failed Update | 📋 Planned |
+| #89 | Contact Categories | 📋 Planned |
+| #97 | Save Search Criteria For Leads And Properties | 📋 Planned |
+| #100 | MLS Listing Photo Lightbox | 📋 Planned |
+| #101 | Map View For MLS Listing | 📋 Planned |
 | #103 | Linux Build On Tag | 📋 Planned |
+| #102 | Twilio Calling Integration | 📋 Planned |
+| #157 | Notification For Email Received | 📋 Planned |
 | #175 | Configure Email Settings | 📋 Planned |
 | #176 | Send Email To Contact | 📋 Planned |
 | #177 | Use Email Templates | 📋 Planned |
