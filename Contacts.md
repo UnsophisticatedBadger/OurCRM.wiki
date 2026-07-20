@@ -13,4 +13,9 @@ Click any column header to sort by that column; click the same header again to r
 ## View Contact Details
 Double-clicking a contact in the list opens a details view listing everything on file for them — name, email, phone, full address (street, city, state, and ZIP), notes, and tags — with "Not provided" shown for anything left blank. Previous and Next buttons step through the contacts in the same order as the list; clicking Next past the last contact wraps around to the first, and clicking Previous from the first wraps to the last. Click "Back to List" or press Escape to return to the contact list, with the contact you were viewing still selected.
 
-Edit, Delete, and Add Note buttons also appear on this screen, though they're placeholders for now — clicking them doesn't do anything yet. The underlying actions ship in upcoming stories.
+Edit, Delete, and Add Note buttons also appear on this screen. Delete and Add Note are still placeholders — clicking them doesn't do anything yet. Edit is live; see below.
+
+## Edit a Contact
+Click Edit on a contact's details view to open the same form used for creating contacts, pre-populated with that contact's current data and titled "Edit Contact." Change any field and click Save — the same validation rules apply as when creating a contact (a name is required, email and phone are checked for valid format). Saving updates the contact and returns you to the details view with the new values showing immediately; clicking Cancel instead discards your changes and returns you to the details view with the original data untouched. Edits persist the next time you open OurCRM.
+
+You can also jump straight to editing from the contact list itself: right-click a contact and choose Edit, or select it and press Ctrl+E (Cmd+E on macOS).
