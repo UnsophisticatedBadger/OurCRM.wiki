@@ -42,11 +42,11 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 
 | # | Story | Status |
 |---|-------|--------|
-| #56 | Create A New Contact | 📋 Planned |
-| #57 | View Contact List | 📋 Planned |
-| #58 | View Contact Details | 📋 Planned |
-| #59 | Edit A Contact | 📋 Planned |
-| #60 | Delete A Contact | 📋 Planned |
+| #56 | Create A New Contact | ✅ Done |
+| #57 | View Contact List | ✅ Done |
+| #58 | View Contact Details | ✅ Done |
+| #59 | Edit A Contact | ✅ Done |
+| #60 | Delete A Contact | ✅ Done |
 | #64 | Search Contacts | 📋 Planned |
 | #43 | Manually Add Contact To Call List | 📋 Planned |
 | #44 | View Call List | 📋 Planned |
