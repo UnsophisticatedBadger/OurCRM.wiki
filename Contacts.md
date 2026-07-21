@@ -13,9 +13,14 @@ Click any column header to sort by that column; click the same header again to r
 ## View Contact Details
 Double-clicking a contact in the list opens a details view listing everything on file for them — name, email, phone, full address (street, city, state, and ZIP), notes, and tags — with "Not provided" shown for anything left blank. Previous and Next buttons step through the contacts in the same order as the list; clicking Next past the last contact wraps around to the first, and clicking Previous from the first wraps to the last. Click "Back to List" or press Escape to return to the contact list, with the contact you were viewing still selected.
 
-Edit, Delete, and Add Note buttons also appear on this screen. Delete and Add Note are still placeholders — clicking them doesn't do anything yet. Edit is live; see below.
+Edit, Delete, and Add Note buttons also appear on this screen. Add Note is still a placeholder — clicking it doesn't do anything yet. Edit and Delete are live; see below.
 
 ## Edit a Contact
 Click Edit on a contact's details view to open the same form used for creating contacts, pre-populated with that contact's current data and titled "Edit Contact." Change any field and click Save — the same validation rules apply as when creating a contact (a name is required, email and phone are checked for valid format). Saving updates the contact and returns you to the details view with the new values showing immediately; clicking Cancel instead discards your changes and returns you to the details view with the original data untouched. Edits persist the next time you open OurCRM.
 
 You can also jump straight to editing from the contact list itself: right-click a contact and choose Edit, or select it and press Ctrl+E (Cmd+E on macOS).
+
+## Delete a Contact
+Click Delete on a contact's details view to open a confirmation dialog naming the contact and warning that the action can't be undone. Confirming removes the contact from the database and takes you back to the contact list; clicking Cancel instead closes the dialog and leaves the contact untouched. Deletions persist the next time you open OurCRM.
+
+You can also delete straight from the contact list: select a contact and press the Delete key, or right-click and choose Delete — the same confirmation dialog opens either way, over the list instead of the details view.
