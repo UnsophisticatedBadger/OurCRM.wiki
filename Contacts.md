@@ -24,3 +24,8 @@ You can also jump straight to editing from the contact list itself: right-click 
 Click Delete on a contact's details view to open a confirmation dialog naming the contact and warning that the action can't be undone. Confirming removes the contact from the database and takes you back to the contact list; clicking Cancel instead closes the dialog and leaves the contact untouched. Deletions persist the next time you open OurCRM.
 
 You can also delete straight from the contact list: select a contact and press the Delete key, or right-click and choose Delete — the same confirmation dialog opens either way, over the list instead of the details view.
+
+## Search Contacts
+A search box sits above the contact list — type into it and the list filters with every keystroke. It matches against everything shown in the list columns: first name, last name, street address, city, email, phone, and tags, and it's case-insensitive with partial matching (searching "oak" finds "123 Oak St"). Press Ctrl+F (Cmd+F on macOS) from anywhere in the Contacts section to jump straight to the search box.
+
+If nothing matches, you'll see "No contacts found" with a Clear Search button. Clearing the search box — by deleting your text or clicking that button — brings back the full contact list.
