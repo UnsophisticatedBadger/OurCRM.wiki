@@ -5,6 +5,8 @@ From the Contacts section, click "New Contact" to open a blank form with fields 
 
 Click Save once everything looks right and the form closes, taking you back to the contact list with your new contact now showing in it. If you change your mind, click Cancel instead — the form closes and nothing is saved. Contacts you create are stored securely and are still there the next time you open OurCRM.
 
+A phone number isn't required — you can save a contact with just a name (handy for someone who only leaves an email, like a name collected at a showing sign-in sheet). If the phone number you do enter matches one already on file for a different contact, a warning appears asking you to confirm before saving. This catches accidental duplicate entries while still letting you save anyway for a legitimate case, like two contacts who share a phone number.
+
 ## View Contact List
 The Contacts section shows all your contacts in a table with First Name, Last Name, Street Address, City, Email, Phone, and Tags columns, sorted by last name alphabetically by default. If you haven't added any contacts yet, you'll see a "No contacts yet" message with a "Create Your First Contact" button instead of an empty table.
 

@@ -48,7 +48,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #59 | Edit A Contact | ✅ Done |
 | #60 | Delete A Contact | ✅ Done |
 | #64 | Search Contacts | ✅ Done |
-| #43 | Manually Add Contact To Call List | 📋 Planned |
+| #43 | Manually Add Contact To Call List | ✅ Done |
 | #44 | View Call List | 📋 Planned |
 | #45 | Log Call Outcome | 📋 Planned |
 | #46 | Set Callback Timeframe | 📋 Planned |
