@@ -50,6 +50,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #64 | Search Contacts | ✅ Done |
 | #43 | Manually Add Contact To Call List | ✅ Done |
 | #44 | View Call List | ✅ Done |
+| #89 | Contact Categories | ✅ Done |
 | #45 | Log Call Outcome | 📋 Planned |
 | #46 | Set Callback Timeframe | 📋 Planned |
 | #47 | View Due Callbacks | 📋 Planned |
@@ -194,7 +195,6 @@ Refinements beyond the essentials: advanced notification preferences, import/exp
 | #86 | Log Statistics | 📋 Planned |
 | #93 | Auto-Install Updates | 📋 Planned |
 | #94 | Roll Back A Failed Update | 📋 Planned |
-| #89 | Contact Categories | 📋 Planned |
 | #97 | Save Search Criteria For Leads And Properties | 📋 Planned |
 | #100 | MLS Listing Photo Lightbox | 📋 Planned |
 | #101 | Map View For MLS Listing | 📋 Planned |

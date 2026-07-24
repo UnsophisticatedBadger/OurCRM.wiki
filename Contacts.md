@@ -1,14 +1,16 @@
 # Contacts
 
 ## Create a New Contact
-From the Contacts section, click "New Contact" to open a blank form with fields for first name, last name, email, phone, address (street, city, state, and ZIP), and notes. You need to fill in at least a first or last name — leaving both blank and clicking Save shows "Name is required" and keeps the form open so you can fix it. If you enter an email or phone number, it's checked for a valid format and any problem is flagged right next to that field.
+From the Contacts section, click "New Contact" to open a blank form with fields for first name, last name, email, phone, address (street, city, state, and ZIP), category, and notes. You need to fill in at least a first or last name — leaving both blank and clicking Save shows "Name is required" and keeps the form open so you can fix it. If you enter an email or phone number, it's checked for a valid format and any problem is flagged right next to that field.
+
+The Category dropdown is optional and starts blank. OurCRM comes with six default categories — Past Client, Current Client, Prospect, Vendor, Referral Partner, and Other — and you can add your own; see [Contact Categories](#contact-categories) below.
 
 Click Save once everything looks right and the form closes, taking you back to the contact list with your new contact now showing in it. If you change your mind, click Cancel instead — the form closes and nothing is saved. Contacts you create are stored securely and are still there the next time you open OurCRM.
 
 A phone number isn't required — you can save a contact with just a name (handy for someone who only leaves an email, like a name collected at a showing sign-in sheet). If the phone number you do enter matches one already on file for a different contact, a warning appears asking you to confirm before saving. This catches accidental duplicate entries while still letting you save anyway for a legitimate case, like two contacts who share a phone number.
 
 ## View Contact List
-The Contacts section shows all your contacts in a table with First Name, Last Name, Street Address, City, Email, Phone, and Tags columns, sorted by last name alphabetically by default. If you haven't added any contacts yet, you'll see a "No contacts yet" message with a "Create Your First Contact" button instead of an empty table.
+The Contacts section shows all your contacts in a table with First Name, Last Name, Street Address, City, Email, Phone, Tags, and Category columns, sorted by last name alphabetically by default. If you haven't added any contacts yet, you'll see a "No contacts yet" message with a "Create Your First Contact" button instead of an empty table.
 
 Click any column header to sort by that column; click the same header again to reverse the order — clicking "Last Name" while it's already the sorted-ascending column (the default) flips it to descending, and clicking once more brings it back to ascending, the same way sorting works in a spreadsheet. Double-click any contact to open its details view. Whatever you last sorted by, and how far you'd scrolled, is remembered if you switch to another section and come back to Contacts.
 
@@ -18,7 +20,7 @@ Two toggle buttons above the contact table — "All Contacts" and "Call List" �
 You can also jump straight into the Call List from the dashboard: click the "Call List" quick action there and it takes you to Contacts with the Call List toggle already active.
 
 ## View Contact Details
-Double-clicking a contact in the list opens a details view listing everything on file for them — name, email, phone, full address (street, city, state, and ZIP), notes, and tags — with "Not provided" shown for anything left blank. Previous and Next buttons step through the contacts in the same order as the list; clicking Next past the last contact wraps around to the first, and clicking Previous from the first wraps to the last. Click "Back to List" or press Escape to return to the contact list, with the contact you were viewing still selected.
+Double-clicking a contact in the list opens a details view listing everything on file for them — name, email, phone, full address (street, city, state, and ZIP), notes, tags, and category — with "Not provided" shown for anything left blank. Previous and Next buttons step through the contacts in the same order as the list; clicking Next past the last contact wraps around to the first, and clicking Previous from the first wraps to the last. Click "Back to List" or press Escape to return to the contact list, with the contact you were viewing still selected.
 
 Edit, Delete, and Add Note buttons also appear on this screen. Add Note is still a placeholder — clicking it doesn't do anything yet. Edit and Delete are live; see below.
 
@@ -36,3 +38,10 @@ You can also delete straight from the contact list: select a contact and press t
 A search box sits above the contact list — type into it and the list filters with every keystroke. It matches against everything shown in the list columns: first name, last name, street address, city, email, phone, and tags, and it's case-insensitive with partial matching (searching "oak" finds "123 Oak St"). Press Ctrl+F (Cmd+F on macOS) from anywhere in the Contacts section to jump straight to the search box.
 
 If nothing matches, you'll see "No contacts found" with a Clear Search button. Clearing the search box — by deleting your text or clicking that button — brings back the full contact list.
+
+## Contact Categories
+A category is a single classification per contact — different from tags, which are flexible and many-per-contact. Set it from a dropdown on the Create/Edit Contact form; it's optional and starts blank. OurCRM ships with six default categories: Past Client, Current Client, Prospect, Vendor, Referral Partner, and Other. A contact's category shows in its details view and in the Category column of the contact list.
+
+A dropdown above the contact list filters by category — pick one to narrow the list down, or select "All Categories" to clear the filter.
+
+Click "Manage Categories" (next to the category filter) to open a panel listing every category. Type a name and click Add to create a new one — it's immediately available on the Create/Edit Contact form and the filter dropdown. Select a category and click Rename to change its name; every contact assigned to it updates immediately to show the new name. Select a category and click Delete to remove it: if no contacts are assigned, it's removed right away; if contacts are assigned, you're asked to confirm moving them to "Other" or cancelling — nothing changes until you choose.
