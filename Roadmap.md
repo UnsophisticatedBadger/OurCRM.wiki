@@ -49,7 +49,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #60 | Delete A Contact | ✅ Done |
 | #64 | Search Contacts | ✅ Done |
 | #43 | Manually Add Contact To Call List | ✅ Done |
-| #44 | View Call List | 📋 Planned |
+| #44 | View Call List | ✅ Done |
 | #45 | Log Call Outcome | 📋 Planned |
 | #46 | Set Callback Timeframe | 📋 Planned |
 | #47 | View Due Callbacks | 📋 Planned |

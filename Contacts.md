@@ -12,6 +12,11 @@ The Contacts section shows all your contacts in a table with First Name, Last Na
 
 Click any column header to sort by that column; click the same header again to reverse the order — clicking "Last Name" while it's already the sorted-ascending column (the default) flips it to descending, and clicking once more brings it back to ascending, the same way sorting works in a spreadsheet. Double-click any contact to open its details view. Whatever you last sorted by, and how far you'd scrolled, is remembered if you switch to another section and come back to Contacts.
 
+## View Call List
+Two toggle buttons above the contact table — "All Contacts" and "Call List" — switch between seeing everyone and seeing just the people you can actually call. The Call List view filters out any contact with no phone number on file, since there's nothing to dial for them; everything else about the table (columns, sorting, double-click for details) works the same in either view. Adding a new contact while viewing the Call List shows it right away if it has a phone number.
+
+You can also jump straight into the Call List from the dashboard: click the "Call List" quick action there and it takes you to Contacts with the Call List toggle already active.
+
 ## View Contact Details
 Double-clicking a contact in the list opens a details view listing everything on file for them — name, email, phone, full address (street, city, state, and ZIP), notes, and tags — with "Not provided" shown for anything left blank. Previous and Next buttons step through the contacts in the same order as the list; clicking Next past the last contact wraps around to the first, and clicking Previous from the first wraps to the last. Click "Back to List" or press Escape to return to the contact list, with the contact you were viewing still selected.
 
