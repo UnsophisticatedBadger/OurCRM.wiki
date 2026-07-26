@@ -51,7 +51,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #43 | Manually Add Contact To Call List | ✅ Done |
 | #44 | View Call List | ✅ Done |
 | #89 | Contact Categories | ✅ Done |
-| #45 | Log Call Outcome | 📋 Planned |
+| #45 | Log Call Outcome | ✅ Done |
 | #46 | Set Callback Timeframe | 📋 Planned |
 | #47 | View Due Callbacks | 📋 Planned |
 | #49 | Configure HAR MLS Credentials | 📋 Planned |
@@ -161,6 +161,7 @@ Properties, Transactions, Calendar & Showings, and Tasks — rounding the app ou
 | #141 | Sync With Outlook Calendar | 📋 Planned |
 | #142 | Export Calendar As ICal File | 📋 Planned |
 | #143 | Time Zone Support For Calendar Events | 📋 Planned |
+| #210 | Coordinate Scheduling Across Client Time Zones | 📋 Planned |
 | #144 | Resolve Calendar Sync Conflict | 📋 Planned |
 | #145 | Choose Which Calendar To Sync | 📋 Planned |
 | #146 | Sync Multiple Calendar Accounts | 📋 Planned |

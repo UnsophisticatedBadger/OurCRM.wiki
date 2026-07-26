@@ -24,6 +24,13 @@ Double-clicking a contact in the list opens a details view listing everything on
 
 Edit, Delete, and Add Note buttons also appear on this screen. Add Note is still a placeholder — clicking it doesn't do anything yet. Edit and Delete are live; see below.
 
+## Log a Call Outcome
+A "Log Outcome" button on the contact details view lets you record what happened after calling someone. Click it, choose one of four outcomes — No Answer, Call Back, Became Client, or Not Interested — and confirm to save it with a timestamp. Every outcome you've ever logged for that contact stays visible in a call history list on their details view, so you can see the full sequence of past calls, not just the latest one.
+
+Logging No Answer or Call Back updates that contact's row in the Call List view with two extra columns — Last Contacted and Last Outcome — so you can see at a glance who you've reached and who still needs a callback. These columns only appear in the Call List view; the All Contacts view stays as it was.
+
+Logging Not Interested removes the contact from the Call List immediately — there's no point calling them again — though they still show up in the All Contacts view. Logging Became Client does the opposite: the contact's category automatically switches to "Current Client" and their name gets a ★ Client badge in the contact list, while they remain visible in the Call List. To see everyone you've converted, filter the contact list by the "Current Client" category (see [Contact Categories](#contact-categories) above).
+
 ## Edit a Contact
 Click Edit on a contact's details view to open the same form used for creating contacts, pre-populated with that contact's current data and titled "Edit Contact." Change any field and click Save — the same validation rules apply as when creating a contact (a name is required, email and phone are checked for valid format). Saving updates the contact and returns you to the details view with the new values showing immediately; clicking Cancel instead discards your changes and returns you to the details view with the original data untouched. Edits persist the next time you open OurCRM.
 
