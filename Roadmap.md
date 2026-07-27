@@ -52,7 +52,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #44 | View Call List | ✅ Done |
 | #89 | Contact Categories | ✅ Done |
 | #45 | Log Call Outcome | ✅ Done |
-| #46 | Set Callback Timeframe | 📋 Planned |
+| #46 | Set Callback Timeframe | ✅ Done |
 | #47 | View Due Callbacks | 📋 Planned |
 | #49 | Configure HAR MLS Credentials | 📋 Planned |
 | #51 | Search HAR MLS Listings | 📋 Planned |

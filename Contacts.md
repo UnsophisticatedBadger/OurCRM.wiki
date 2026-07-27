@@ -31,6 +31,13 @@ Logging No Answer or Call Back updates that contact's row in the Call List view 
 
 Logging Not Interested removes the contact from the Call List immediately — there's no point calling them again — though they still show up in the All Contacts view. Logging Became Client does the opposite: the contact's category automatically switches to "Current Client" and their name gets a ★ Client badge in the contact list, while they remain visible in the Call List. To see everyone you've converted, filter the contact list by the "Current Client" category (see [Contact Categories](#contact-categories) above).
 
+## Set a Callback Timeframe
+When you log a Call Back outcome, a second set of options appears in the same dialog asking when to call back — This Week, Next Week, In Two Weeks, or This Month. Pick one and confirm, and OurCRM works out the actual date range for you (for example, "This Month" covers today through the end of the current calendar month) and saves it along with the outcome.
+
+Once a callback range is saved, that contact drops out of the Call List until the range actually starts — there's no point being reminded to call someone next week today. As soon as the start date arrives, they reappear automatically, so the Call List always reflects who you can usefully call right now. The Last Outcome column shows the due date alongside the outcome, e.g. "Call Back — due 2026-08-02", so you can see at a glance when a callback is expected without opening the contact's details.
+
+The Call List is sorted to put the most urgent callbacks first: overdue callbacks (past their due date) at the top, then callbacks due today, then callbacks due later this week, with everyone else after that. Within each group, contacts are sorted alphabetically by last name as usual.
+
 ## Edit a Contact
 Click Edit on a contact's details view to open the same form used for creating contacts, pre-populated with that contact's current data and titled "Edit Contact." Change any field and click Save — the same validation rules apply as when creating a contact (a name is required, email and phone are checked for valid format). Saving updates the contact and returns you to the details view with the new values showing immediately; clicking Cancel instead discards your changes and returns you to the details view with the original data untouched. Edits persist the next time you open OurCRM.
 
