@@ -68,7 +68,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #75 | Mark Lead As Converted | 📋 Planned |
 | #50 | Windows Installer | 📋 Planned |
 | #55 | MacOS Build On Tag | 📋 Planned |
-| #20 | Dashboard Stats Widget | 📋 Planned |
+| #20 | Dashboard Stats Widget | ✅ Done |
 | #21 | Dashboard Today's Schedule Widget | 📋 Planned |
 | #22 | Dashboard Recent Activity Widget | 📋 Planned |
 | #23 | Security Event Logging | 📋 Planned |

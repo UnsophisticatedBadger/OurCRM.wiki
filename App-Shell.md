@@ -28,3 +28,6 @@ The Security category controls auto-lock: set how many minutes OurCRM can sit id
 
 ## Home Dashboard
 The Dashboard is where OurCRM opens by default after you log in (unless you've changed your Default Landing Page in General settings), giving you an overview before you dive into a specific section. It has three areas: a Stats region showing at-a-glance counts for Contacts, Active Leads, Properties, and items Due Today; a Today's Schedule area for today's calendar events and showings; and Quick Actions — one-click New Contact, New Lead, New Property, and New Task buttons that jump straight to the right section. Today's Schedule is a placeholder for now and will show your actual day once that feature lands.
+
+## Dashboard Stat Tiles
+The Contacts, Active Leads, and Due Today tiles show real, live counts: Contacts is your total contact count, Active Leads is your total lead count, and Due Today is how many contacts have a callback outcome due today. Every tile updates automatically each time you return to the Dashboard, so the numbers are always current without needing to restart the app. The Properties tile always shows 0 for now — it's a placeholder until property listings are built.
