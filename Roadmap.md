@@ -60,7 +60,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #53 | Add Property Owner To Call List From MLS | 📋 Planned |
 | #54 | Google Voice Click-to-Call | 📋 Planned |
 | #78 | Fetch HAR MLS Listings | 📋 Planned |
-| #70 | Create A New Lead | 📋 Planned |
+| #70 | Create A New Lead | ✅ Done |
 | #71 | View Lead List | 📋 Planned |
 | #72 | Edit A Lead | 📋 Planned |
 | #73 | Move Lead Through Pipeline | 📋 Planned |
@@ -246,6 +246,7 @@ Refinements beyond the essentials: advanced notification preferences, import/exp
 | #203 | Save AI Lead Summary To Lead Record | 📋 Planned |
 | #204 | Custom AI Email Tones | 📋 Planned |
 | #205 | AI Lead Preferences Panel | 📋 Planned |
+| #212 | Configure Week Start Day | 📋 Planned (deprioritized to last, pending backlog review) |
 
 ---
 
