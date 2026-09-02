@@ -61,7 +61,7 @@ Contacts, Leads, MLS Integration (HAR MLS), Telephony (Google Voice click-to-cal
 | #54 | Google Voice Click-to-Call | 📋 Planned |
 | #78 | Fetch HAR MLS Listings | 📋 Planned |
 | #70 | Create A New Lead | ✅ Done |
-| #71 | View Lead List | 📋 Planned |
+| #71 | View Lead List | ✅ Done |
 | #72 | Edit A Lead | 📋 Planned |
 | #73 | Move Lead Through Pipeline | 📋 Planned |
 | #74 | View Sales Pipeline | 📋 Planned |
