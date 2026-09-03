@@ -17,3 +17,10 @@ Click any column header to sort by that column; click it again to reverse the or
 Double-click any lead to open a read-only details view showing all of its fields, including desired location, property type, and notes — there's nothing to edit here, just a Close button.
 
 If you haven't created any leads yet, the list shows "No leads yet" and the button above it reads "Create Your First Lead."
+
+## Edit A Lead
+From a lead's details view, click Edit to open a form pre-populated with everything you've already entered — name, status, email, phone, source, budget, desired location, property type, timeline, and notes. Change whatever needs updating and click Save; the details view updates immediately with your changes, and so does that lead's row in the list. Click Cancel instead and nothing changes — the details view keeps showing the original data.
+
+Source is a dropdown with common options (Referral, Website, Open House, Social Media, Cold Call, Walk-in) plus "Other," which reveals a free-text field for anything not on the list — the same dropdown appears whether you're creating or editing a lead. The same validation rules from creating a lead apply here too: name and status are required, and if you set both a minimum and maximum budget, the minimum can't exceed the maximum.
+
+For a quick status change without opening the full form, right-click a lead in the list and choose Change Status — pick Hot, Warm, or Cold and the row updates right away. All edits, however you make them, are saved securely and are still there the next time you open OurCRM.
