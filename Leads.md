@@ -31,3 +31,8 @@ Every lead also tracks a pipeline stage — New Lead, Contacted, Qualified, Show
 Selecting "Lost" reveals an optional Reason field where you can jot down why (e.g. "Chose another agent"). It's entirely optional — you can save a Lost lead with no reason at all. If you later move a lead off the Lost stage, its stored reason is cleared, so an old explanation doesn't linger once it's no longer relevant.
 
 The lead list's Stage column shows every lead's current stage at a glance, and like every other field, stage changes are saved securely and persist across restarts.
+
+## View Sales Pipeline
+Click the "Pipeline" toggle in the Leads section to switch from the list to a kanban board organized by pipeline stage — click it again to go back to the list. The board shows one column per stage, always in the same order: New Lead, Contacted, Qualified, Showing Scheduled, Offer Made, Under Contract, Closed, Lost. Each column header shows the stage name and how many leads are currently in it, and a stage with no leads still shows its column with a "No leads" placeholder rather than disappearing.
+
+Each lead appears as a card showing its name, a color-coded Hot/Warm/Cold indicator, and its budget range — enough to gauge the lead at a glance without opening it. Clicking a card opens the same details view you'd get from the list. To move a lead to a different stage, drag its card into another column — the change takes effect and is saved immediately, no need to open the lead or use the Edit form.
