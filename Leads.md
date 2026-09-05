@@ -24,3 +24,10 @@ From a lead's details view, click Edit to open a form pre-populated with everyth
 Source is a dropdown with common options (Referral, Website, Open House, Social Media, Cold Call, Walk-in) plus "Other," which reveals a free-text field for anything not on the list — the same dropdown appears whether you're creating or editing a lead. The same validation rules from creating a lead apply here too: name and status are required, and if you set both a minimum and maximum budget, the minimum can't exceed the maximum.
 
 For a quick status change without opening the full form, right-click a lead in the list and choose Change Status — pick Hot, Warm, or Cold and the row updates right away. All edits, however you make them, are saved securely and are still there the next time you open OurCRM.
+
+## Move Lead Through Pipeline
+Every lead also tracks a pipeline stage — New Lead, Contacted, Qualified, Showing Scheduled, Offer Made, Under Contract, Closed, or Lost — separate from its Hot/Warm/Cold status. A new lead starts out in the New Lead stage until you change it. The lead details view shows the current stage and, via Edit, a Stage dropdown lets you move it to any other stage — forward or backward — there's no locked progression, so correcting a mistaken stage or reopening a stalled lead is always one change away.
+
+Selecting "Lost" reveals an optional Reason field where you can jot down why (e.g. "Chose another agent"). It's entirely optional — you can save a Lost lead with no reason at all. If you later move a lead off the Lost stage, its stored reason is cleared, so an old explanation doesn't linger once it's no longer relevant.
+
+The lead list's Stage column shows every lead's current stage at a glance, and like every other field, stage changes are saved securely and persist across restarts.
